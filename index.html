@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>가위바위보 대결</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="game-wrap">
+
+    <div id="score-bar">
+      <div class="score-side">
+        <span class="score-label">나</span>
+        <span id="my-score" class="score-num">0</span>
+      </div>
+      <span class="score-sep">:</span>
+      <div class="score-side">
+        <span id="opp-score" class="score-num">0</span>
+        <span class="score-label">상대</span>
+      </div>
+    </div>
+
+    <div id="status-bar">
+      <span id="status-text">준비 중...</span>
+      <span id="round-counter">라운드 1 / 5</span>
+    </div>
+
+    <div id="timer-track">
+      <div id="timer-fill"></div>
+    </div>
+
+    <div id="battle-area">
+      <div class="card" id="my-card">
+        <div class="card-emoji" id="my-emoji">❓</div>
+        <div class="card-label">나</div>
+      </div>
+      <div id="vs-label">VS</div>
+      <div class="card" id="opp-card">
+        <div class="card-emoji" id="opp-emoji">❓</div>
+        <div class="card-label">상대</div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button class="choice-btn" data-choice="rock" aria-label="바위">
+        <span class="choice-emoji">✊</span>
+        <span class="choice-name">바위</span>
+      </button>
+      <button class="choice-btn" data-choice="scissors" aria-label="가위">
+        <span class="choice-emoji">✌️</span>
+        <span class="choice-name">가위</span>
+      </button>
+      <button class="choice-btn" data-choice="paper" aria-label="보">
+        <span class="choice-emoji">✋</span>
+        <span class="choice-name">보</span>
+      </button>
+    </div>
+
+    <p id="hint">5초 안에 가위·바위·보 중 하나를 선택하세요 · 5판 3승제</p>
+
+    <div id="overlay" class="hidden">
+      <div id="overlay-title">결과</div>
+      <div id="overlay-desc"></div>
+      <button id="restart-btn">다시하기</button>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
